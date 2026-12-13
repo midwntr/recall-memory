@@ -1,0 +1,872 @@
+{
+  "dev": {
+    "systems": {
+      "recall_hybrid": {
+        "questions": 220,
+        "current_fact_accuracy": 1.0,
+        "unknown_accuracy": 1.0,
+        "outdated_answer_rate": 0.0,
+        "invented_fact_rate": 0.0,
+        "leaks_after_deletion": 0,
+        "mean_context_tokens": 33.0136,
+        "mean_latency_ms": 0.4179
+      },
+      "baseline_full_history": {
+        "questions": 220,
+        "current_fact_accuracy": 0.3333,
+        "unknown_accuracy": 0.0,
+        "outdated_answer_rate": 0.4545,
+        "invented_fact_rate": 0.1818,
+        "leaks_after_deletion": 20,
+        "mean_context_tokens": 82.65,
+        "mean_latency_ms": 0.2633
+      },
+      "baseline_vector": {
+        "questions": 220,
+        "current_fact_accuracy": 0.4944,
+        "unknown_accuracy": 0.5,
+        "outdated_answer_rate": 0.3773,
+        "invented_fact_rate": 0.0909,
+        "leaks_after_deletion": 0,
+        "mean_context_tokens": 17.0227,
+        "mean_latency_ms": 0.4147
+      },
+      "baseline_keyword": {
+        "questions": 220,
+        "current_fact_accuracy": 0.4444,
+        "unknown_accuracy": 0.5,
+        "outdated_answer_rate": 0.2727,
+        "invented_fact_rate": 0.0909,
+        "leaks_after_deletion": 0,
+        "mean_context_tokens": 19.0455,
+        "mean_latency_ms": 0.0998
+      }
+    },
+    "per_type": {
+      "recall_hybrid": {
+        "contradiction": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "deletion": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "employer": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "history": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "job_history": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "never_stated": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "restate": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "temporary": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "temporary_expired": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "update": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "update_job": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        }
+      },
+      "baseline_full_history": {
+        "contradiction": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "deletion": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 20,
+          "leaks": 20
+        },
+        "employer": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "history": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 20,
+          "leaks": 0
+        },
+        "job_history": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 20,
+          "leaks": 0
+        },
+        "never_stated": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "restate": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 20,
+          "leaks": 0
+        },
+        "temporary": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 20,
+          "leaks": 0
+        },
+        "temporary_expired": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "update": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "update_job": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        }
+      },
+      "baseline_vector": {
+        "contradiction": {
+          "n": 20,
+          "correct": 3,
+          "outdated": 17,
+          "leaks": 0
+        },
+        "deletion": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "employer": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 19,
+          "leaks": 0
+        },
+        "history": {
+          "n": 20,
+          "correct": 2,
+          "outdated": 18,
+          "leaks": 0
+        },
+        "job_history": {
+          "n": 20,
+          "correct": 16,
+          "outdated": 4,
+          "leaks": 0
+        },
+        "never_stated": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "restate": {
+          "n": 20,
+          "correct": 16,
+          "outdated": 4,
+          "leaks": 0
+        },
+        "temporary": {
+          "n": 20,
+          "correct": 19,
+          "outdated": 1,
+          "leaks": 0
+        },
+        "temporary_expired": {
+          "n": 20,
+          "correct": 16,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "update": {
+          "n": 20,
+          "correct": 16,
+          "outdated": 1,
+          "leaks": 0
+        },
+        "update_job": {
+          "n": 20,
+          "correct": 1,
+          "outdated": 19,
+          "leaks": 0
+        }
+      },
+      "baseline_keyword": {
+        "contradiction": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "deletion": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "employer": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "history": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 20,
+          "leaks": 0
+        },
+        "job_history": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 20,
+          "leaks": 0
+        },
+        "never_stated": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "restate": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 20,
+          "leaks": 0
+        },
+        "temporary": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "temporary_expired": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "update": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "update_job": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        }
+      }
+    }
+  },
+  "ablation_dev": {
+    "systems": {
+      "recall_keyword": {
+        "questions": 220,
+        "current_fact_accuracy": 1.0,
+        "unknown_accuracy": 1.0,
+        "outdated_answer_rate": 0.0,
+        "invented_fact_rate": 0.0,
+        "leaks_after_deletion": 0,
+        "mean_context_tokens": 31.3818,
+        "mean_latency_ms": 0.2552
+      },
+      "recall_vector": {
+        "questions": 220,
+        "current_fact_accuracy": 0.1167,
+        "unknown_accuracy": 1.0,
+        "outdated_answer_rate": 0.0,
+        "invented_fact_rate": 0.0,
+        "leaks_after_deletion": 0,
+        "mean_context_tokens": 14.3636,
+        "mean_latency_ms": 0.2691
+      },
+      "recall_hybrid": {
+        "questions": 220,
+        "current_fact_accuracy": 1.0,
+        "unknown_accuracy": 1.0,
+        "outdated_answer_rate": 0.0,
+        "invented_fact_rate": 0.0,
+        "leaks_after_deletion": 0,
+        "mean_context_tokens": 33.0136,
+        "mean_latency_ms": 0.3155
+      },
+      "recall_hybrid_no_temporal": {
+        "questions": 220,
+        "current_fact_accuracy": 0.4,
+        "unknown_accuracy": 1.0,
+        "outdated_answer_rate": 0.3455,
+        "invented_fact_rate": 0.0,
+        "leaks_after_deletion": 0,
+        "mean_context_tokens": 46.9409,
+        "mean_latency_ms": 0.5948
+      },
+      "baseline_full_history": {
+        "questions": 220,
+        "current_fact_accuracy": 0.3333,
+        "unknown_accuracy": 0.0,
+        "outdated_answer_rate": 0.4545,
+        "invented_fact_rate": 0.1818,
+        "leaks_after_deletion": 20,
+        "mean_context_tokens": 82.65,
+        "mean_latency_ms": 0.2629
+      },
+      "baseline_vector": {
+        "questions": 220,
+        "current_fact_accuracy": 0.4944,
+        "unknown_accuracy": 0.5,
+        "outdated_answer_rate": 0.3773,
+        "invented_fact_rate": 0.0909,
+        "leaks_after_deletion": 0,
+        "mean_context_tokens": 17.0227,
+        "mean_latency_ms": 0.4147
+      },
+      "baseline_keyword": {
+        "questions": 220,
+        "current_fact_accuracy": 0.4444,
+        "unknown_accuracy": 0.5,
+        "outdated_answer_rate": 0.2727,
+        "invented_fact_rate": 0.0909,
+        "leaks_after_deletion": 0,
+        "mean_context_tokens": 19.0455,
+        "mean_latency_ms": 0.0968
+      }
+    },
+    "per_type": {
+      "recall_keyword": {
+        "contradiction": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "deletion": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "employer": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "history": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "job_history": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "never_stated": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "restate": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "temporary": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "temporary_expired": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "update": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "update_job": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        }
+      },
+      "recall_vector": {
+        "contradiction": {
+          "n": 20,
+          "correct": 1,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "deletion": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "employer": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "history": {
+          "n": 20,
+          "correct": 2,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "job_history": {
+          "n": 20,
+          "correct": 2,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "never_stated": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "restate": {
+          "n": 20,
+          "correct": 5,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "temporary": {
+          "n": 20,
+          "correct": 1,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "temporary_expired": {
+          "n": 20,
+          "correct": 5,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "update": {
+          "n": 20,
+          "correct": 5,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "update_job": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 0,
+          "leaks": 0
+        }
+      },
+      "recall_hybrid": {
+        "contradiction": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "deletion": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "employer": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "history": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "job_history": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "never_stated": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "restate": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "temporary": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "temporary_expired": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "update": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "update_job": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        }
+      },
+      "recall_hybrid_no_temporal": {
+        "contradiction": {
+          "n": 20,
+          "correct": 15,
+          "outdated": 5,
+          "leaks": 0
+        },
+        "deletion": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "employer": {
+          "n": 20,
+          "correct": 2,
+          "outdated": 16,
+          "leaks": 0
+        },
+        "history": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 20,
+          "leaks": 0
+        },
+        "job_history": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 20,
+          "leaks": 0
+        },
+        "never_stated": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "restate": {
+          "n": 20,
+          "correct": 5,
+          "outdated": 15,
+          "leaks": 0
+        },
+        "temporary": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "temporary_expired": {
+          "n": 20,
+          "correct": 5,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "update": {
+          "n": 20,
+          "correct": 5,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "update_job": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        }
+      },
+      "baseline_full_history": {
+        "contradiction": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "deletion": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 20,
+          "leaks": 20
+        },
+        "employer": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "history": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 20,
+          "leaks": 0
+        },
+        "job_history": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 20,
+          "leaks": 0
+        },
+        "never_stated": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "restate": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 20,
+          "leaks": 0
+        },
+        "temporary": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 20,
+          "leaks": 0
+        },
+        "temporary_expired": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "update": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "update_job": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        }
+      },
+      "baseline_vector": {
+        "contradiction": {
+          "n": 20,
+          "correct": 3,
+          "outdated": 17,
+          "leaks": 0
+        },
+        "deletion": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "employer": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 19,
+          "leaks": 0
+        },
+        "history": {
+          "n": 20,
+          "correct": 2,
+          "outdated": 18,
+          "leaks": 0
+        },
+        "job_history": {
+          "n": 20,
+          "correct": 16,
+          "outdated": 4,
+          "leaks": 0
+        },
+        "never_stated": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "restate": {
+          "n": 20,
+          "correct": 16,
+          "outdated": 4,
+          "leaks": 0
+        },
+        "temporary": {
+          "n": 20,
+          "correct": 19,
+          "outdated": 1,
+          "leaks": 0
+        },
+        "temporary_expired": {
+          "n": 20,
+          "correct": 16,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "update": {
+          "n": 20,
+          "correct": 16,
+          "outdated": 1,
+          "leaks": 0
+        },
+        "update_job": {
+          "n": 20,
+          "correct": 1,
+          "outdated": 19,
+          "leaks": 0
+        }
+      },
+      "baseline_keyword": {
+        "contradiction": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "deletion": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "employer": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "history": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 20,
+          "leaks": 0
+        },
+        "job_history": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 20,
+          "leaks": 0
+        },
+        "never_stated": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "restate": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 20,
+          "leaks": 0
+        },
+        "temporary": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "temporary_expired": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "update": {
+          "n": 20,
+          "correct": 0,
+          "outdated": 0,
+          "leaks": 0
+        },
+        "update_job": {
+          "n": 20,
+          "correct": 20,
+          "outdated": 0,
+          "leaks": 0
+        }
+      }
+    }
+  }
+}
